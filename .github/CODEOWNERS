@@ -1,7 +1,7 @@
 # Ruby dependency surface
-Gemfile*              @Automattic/apps-infra-tooling
-.rubocop*.yml         @Automattic/apps-infra-tooling
+Gemfile*              @Automattic/apps-infrastructure
+.rubocop*.yml         @Automattic/apps-infrastructure
 
 # CI and automation
-.buildkite/           @Automattic/apps-infra-tooling
-.github/dependabot.yml @Automattic/apps-infra-tooling
+.buildkite/           @Automattic/apps-infrastructure
+.github/dependabot.yml @Automattic/apps-infrastructure
